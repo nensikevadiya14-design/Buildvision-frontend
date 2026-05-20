@@ -1,0 +1,338 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+  position: absolute;
+  top: 25px;
+  width: 100%;
+  padding: 0 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+.project-log {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #090909;
+}
+
+.project-logo img {
+  width: 32px;
+  height: 32px;
+  filter: none;
+}
+
+/* MENU */
+
+.navbar.dark {
+  background: white;
+  box-shadow: 0 2px 10px rgba(235, 233, 233, 0.05);
+}
+
+.navbar.dark .menu a {
+  color: #333;
+  border: 1px solid #ddd;
+}
+ 
+
+.menu {
+  display: flex;
+  gap: 18px;
+  backdrop-filter: blur(8px);
+  padding: 6px;
+  border-radius: 40px;
+}
+
+.menu a {
+  padding: 8px 18px;
+  font-size: 15px;
+  border: 1px solid #00000020;
+  color: #333; /* dark text */
+  border-radius: 30px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.menu .active {
+  color: #000;
+  background: #fff;
+}
+
+.nav-btn {
+  background: #2e4155;
+  color: #fff;
+  font-family: 'Playfair Display', serif;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+/* Main Studio Section */
+.studio-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 100px;
+  min-height: 90vh;
+}
+
+.studio-image-container {
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.studio-image-container img {
+  width: 80%;
+  margin-top: 50px;
+  max-width: 550px;
+  height: auto;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.studio-content {
+  padding: 40px 80px 40px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.studio-header h1 {
+  font-family: var(--nutmeg-font-serif);
+  font-size: 56px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  color: #000;
+  line-height: 1.1;
+  font-style: italic;
+  text-align: right;
+}
+
+.studio-info {
+  text-align: right;
+  margin-bottom: 30px;
+  font-size: 13px;
+  color: #100f0f;
+}
+
+.studio-info p {
+  margin-bottom: 5px;
+  color: #000;
+}
+
+.discovery-call-btn {
+  background-color:#af9155eb;
+  color: rgb(237, 234, 234);
+  border: none;
+  padding: 15px 40px;
+  font-size: 14px;
+  width: fit-content;
+  align-self: flex-end;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.social-icons-contact {
+  display: flex;
+  gap: 15px;
+  align-self: flex-end;
+  margin-bottom: 40px;
+}
+
+.social-icons-contact a {
+  color: var(--nutmeg-brown);
+  font-size: 18px;
+}
+
+/* Contact Form */
+.contact-form-main {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+   margin-bottom: -100px;
+}
+
+.contact-form-main input, .contact-form-main textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e1e1e1;
+  background: transparent;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.contact-form-main label {
+  font-size: 12px;
+  color: #777;
+}
+
+.send-btn-main {
+  background-color: var(--nutmeg-brown);
+  color: white;
+  border: none;
+  padding: 12px 35px;
+  width: fit-content;
+  align-self: flex-end;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Process Section */
+.how-work-section {
+  padding: 100px 60px;
+}
+
+.how-work-section h2 {
+  font-family: var(--nutmeg-font-serif);
+  font-size: 32px;
+  font-weight: 400;
+  font-style: italic;
+  margin-bottom: 50px;
+}
+
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: #555;
+}
+
+.step-circle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid var(--nutmeg-brown);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--nutmeg-brown);
+}
+
+/* Service Guide Section */
+.service-guide-section {
+  background-color: #f6f5f1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 80px 0;
+}
+
+.guide-content {
+  padding: 20px 80px;
+}
+
+.guide-content h2 {
+  font-family: var(--nutmeg-font-serif);
+  font-size: 44px;
+  font-weight: 400;
+  margin-bottom: 25px;
+  line-height: 1.2;
+}
+
+.guide-content p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 10px;
+  max-width: 500px;
+}
+
+.guide-form {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.guide-form-inputs {
+  display: flex;
+  gap: 10px;
+}
+
+.guide-form-inputs input {
+  padding: 10px;
+  border: none;
+  background: white;
+  flex: 1;
+}
+
+.guide-send-btn {
+  background-color: #af9155eb;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  width: fit-content;
+  cursor: pointer;
+}
+
+.guide-disclaimer {
+  font-size: 10px !important;
+  color: #999 !important;
+  margin-top: 15px;
+}
+
+.guide-image {
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.phone-mockup {
+  width: 280px;
+  height: auto;
+  z-index: 2;
+}
+
+.bg-shape {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background-color: var(--nutmeg-light-brown);
+  opacity: 0.3;
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  bottom: -20px;
+  right: 50px;
+  z-index: 1;
+}
+
+@media (max-width: 900px) {
+  .studio-section, .process-steps, .service-guide-section {
+    grid-template-columns: 1fr;
+  }
+  
+  .studio-content {
+    padding: 20px;
+  }
+  
+  .studio-header h1 {
+    font-size: 42px;
+    text-align: center;
+  }
+  
+  .studio-info, .discovery-call-btn, .social-icons-contact, .send-btn-main {
+    text-align: center;
+    align-self: center;
+  }
+}

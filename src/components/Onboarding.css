@@ -1,0 +1,129 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: "Poppins", sans-serif;
+}
+
+.hero{
+height:100vh;
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px;
+position:relative;
+}
+
+/* overlay */
+
+.hero::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.45);
+}
+
+.hero > *{
+position:relative;
+z-index:2;
+}
+
+/* LEFT TEXT */
+
+.left-content h1{
+color:white;
+font-size:60px;
+font-family: 'Playfair Display', serif;
+margin-top:150px;
+}
+
+.left-content p{
+color:white;
+font-family: 'Playfair Display', serif;
+font-size:18px;
+}
+
+/* RIGHT PANEL */
+
+.right-panel{
+width:600px;
+padding:40px;
+border-radius:30px;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+color:white;
+}
+
+.right-panel h2{
+font-size:30px;
+margin-bottom:25px;
+text-align: center;
+font-family:serif;
+}
+
+/* OPTIONS */
+
+.options{
+list-style:none;
+display:flex;
+flex-direction:column;
+gap:15px;
+margin-bottom:30px;
+}
+
+.options li{
+  cursor:pointer;
+  transition: all 0.3s ease;
+  background: rgba(255,255,255,0.35);
+  padding:10px 20px;
+  width: 500px;
+  border-radius:30px;
+  color:#2c2c2c;
+  font-weight:500;
+}
+
+/* Hover Effect */
+.options li:hover{
+  background:#7b5634;
+  color:white;
+  transform: scale(1.05);
+}
+
+/* Selected Option */
+.options li.active{
+  background:#7b5634;
+  color:white;
+}
+
+/* BUTTON */
+
+.continue-btn{
+width:200px;
+margin-left: 150px;
+padding:10px;
+border:none;
+border-radius:30px;
+background:#7b5634;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.continue-btn:hover{
+background:#5e3e22;
+}
+.options li{
+cursor:pointer;
+transition:0.3s;
+}
+
+.options li.active{
+background:#7b5634;
+color:white;
+}

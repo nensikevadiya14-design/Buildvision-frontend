@@ -1,0 +1,289 @@
+.furniture-page {
+    width: 100%;
+    min-height: 100vh;
+    background: #0a0a0a;
+    font-family: 'Inter', sans-serif;
+    color: #333;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.back-home-btn {
+    position: fixed;
+    top: 20px;
+    left: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+.back-home-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateX(-5px);
+}
+
+.planner-container {
+    background: #fff;
+    border-radius: 32px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 40px auto;
+    display: flex;
+    overflow: hidden;
+    min-height: 850px;
+    box-shadow: 0 40px 80px rgba(0,0,0,0.4);
+}
+
+/* LEFT PANEL */
+.settings-panel {
+    flex: 0 0 450px;
+    padding: 50px;
+    border-right: 1px solid #f0f0f0;
+    display: flex;
+    flex-direction: column;
+}
+
+.step-section {
+    margin-bottom: 40px;
+}
+
+.step-section h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #1a1a1a;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.step-section h2 span {
+    font-style: italic;
+    font-weight: 400;
+    color: #999;
+}
+
+.upload-area {
+    background: #fcfcfc;
+    border: 2px dashed #e0e0e0;
+    padding: 40px 20px;
+    border-radius: 20px;
+    text-align: center;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.upload-area:hover {
+    border-color: #c1a17b;
+    background: #fffafa;
+}
+
+.room-icon {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.upload-box p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.upload-hint {
+    font-size: 11px;
+    color: #bbb;
+}
+
+.style-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.style-chip {
+    padding: 12px;
+    border: 1px solid #eee;
+    background: #fff;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #666;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.style-chip:hover {
+    border-color: #c1a17b;
+    color: #c1a17b;
+}
+
+.style-chip.active {
+    background: #c1a17b;
+    color: #fff;
+    border-color: #c1a17b;
+    box-shadow: 0 8px 20px rgba(193, 161, 123, 0.2);
+}
+
+.budget-selector {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.budget-opt {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.budget-opt input {
+    margin-right: 15px;
+}
+
+.budget-opt.active {
+    border-color: #1a1a1a;
+    background: #f8f9fa;
+}
+
+.budget-opt span {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.generate-btn.suggest {
+    background: #c1a17b;
+    padding: 22px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.generate-btn.suggest:hover {
+    background: #a88a64;
+    transform: scale(1.02);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* RIGHT PANEL */
+.preview-panel {
+    flex: 1;
+    background: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.furniture-showcase {
+    height: 100%;
+    position: relative;
+}
+
+.furniture-showcase img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.showcase-overlay {
+    position: absolute;
+    bottom: 60px;
+    left: 60px;
+    right: 60px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(20px);
+    padding: 40px;
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    z-index: 5;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+}
+
+.showcase-overlay h3 {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 15px;
+    letter-spacing: -0.5px;
+}
+
+.showcase-overlay p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* AI Result Card */
+.ai-result-card {
+    background: #fff;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.06);
+    max-height: 90%;
+    overflow-y: auto;
+    width: 100%;
+    margin: 40px;
+    border: 1px solid #f0f0f0;
+    z-index: 20;
+}
+
+.ai-result-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    color: #1a1a1a;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #ca9f6b;
+    padding-bottom: 15px;
+}
+
+.result-content {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #444;
+}
+
+.result-content p {
+    margin-bottom: 15px;
+}
+
+.download-btn {
+    width: 100%;
+    margin-top: 30px;
+    padding: 16px;
+    background: #1a1a1a;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.download-btn:hover {
+    background: #ca9f6b;
+}
+
+.generate-btn:disabled {
+    background: #eee !important;
+    color: #bbb !important;
+    cursor: not-allowed;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+.preview-panel {
+    flex: 1;
+    background: #fafafa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow-y: auto;
+}

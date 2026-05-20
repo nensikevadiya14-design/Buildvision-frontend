@@ -1,0 +1,40 @@
+/* RESET */
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  background: #ffffff !important;
+}
+
+/* STOP AUTO DARK MODE */
+:root {
+  color-scheme: light;
+  --nutmeg-brown: #af9155eb;
+  --nutmeg-light-brown: #f6f5f1;
+  --nutmeg-font-serif: 'Playfair Display', serif;
+}
+
+/* Remove Vite template styling */
+#root {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* App wrapper */
+.app-wrapper {
+  min-height: 100vh;
+  background-color: #ffffff;
+}
